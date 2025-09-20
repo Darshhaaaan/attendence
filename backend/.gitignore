@@ -1,0 +1,8 @@
+backend/images
+backend/uploads
+static/ngrok_url.json
+static/uploads
+__pycache__/
+*.pyc
+instance/   
+ngrok.yml
